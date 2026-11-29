@@ -10,7 +10,7 @@
         "skipped_old": 0,
         "skipped_undated": 0
       },
-      "last_success_at": "2026-11-29T11:01:28.639987+00:00",
+      "last_success_at": "2026-11-29T19:15:19.338287+00:00",
       "monitoring_started_at": "2026-10-12T20:27:48+00:00",
       "pending": {},
       "seen": [
@@ -76,20 +76,20 @@
       ]
     },
     "Яндекс": {
-      "error": true,
-      "failure_streak": 1,
+      "error": false,
+      "failure_streak": 0,
       "filter_version": 2,
       "initialized": true,
       "last_alert_at": "2026-11-28T14:14:39.563925+00:00",
       "last_counts": {
         "delivered": 1,
-        "skipped_old": 2,
+        "skipped_old": 1,
         "skipped_undated": 0
       },
       "last_error": "Страница проверки доступа: отзывы не получены",
       "last_error_stage": "чтение площадки",
       "last_failure_at": "2026-11-29T11:01:25.561711+00:00",
-      "last_success_at": "2026-11-29T02:41:14.402141+00:00",
+      "last_success_at": "2026-11-29T19:15:17.392155+00:00",
       "monitoring_started_at": "2026-10-12T20:27:48+00:00",
       "pending": {},
       "recovery_notice_pending": false,
@@ -121,6 +121,7 @@
         "73b8f5839a37323dd9fa14520887f2db3599a96783947819c8bf46e1faab4f87",
         "73df9eb084d2271517fc8e9e515497d7df825ac852ae2f4cb0f07d9338f54ab3",
         "7697925c295efb22a2d10b71c108101d4cea53c02ad737700db54141969494fb",
+        "7a7fe64f72b4eb11a632ab461144fd736b7d5c57ca3a448be0a1b4ad11fbf015",
         "7cc2f53eab9b77acc2d51fe73cd2378d1ae2b23247ec3560e13816aae2d7efdc",
         "7d0c752f2eb6327fb306291a05beb1baf107656f0a2b5d10aab14ef02a6923cf",
         "806af1b6c7ff65f4945061d702c75ca383c3e623f52474e5d9a7d467110d0161",
@@ -128,6 +129,7 @@
         "96f80f0933f3d65a00a052031ee3ddeca0c8a9d026a94e1bea90c0556c7c392b",
         "97c91a4dfd8688f331842cb73d7e325c6d2306af42bc190dd2ef18b91c9a89aa",
         "9ef7560aaef934c9a5a59bd022b0148774fdb3c51f60de80c8f39af9e8ea9fe6",
+        "a0cad146718dfdb8ebc94fc6d60c9879370b6a5173da697c2c0ba4f045f1115c",
         "a1618c3c0b3c6fedc5daa8539bf6c8d8f7c7bb0f2f363da6b88e98eba3341fcc",
         "a2b572f1e5ad825036bb1c6ed1b87089132f21ab8c9f29283effbb5e5dc7a695",
         "a4a5da23a00e80f6edae7418acb2d328609193ff516940f538755c057206f33a",
