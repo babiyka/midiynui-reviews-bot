@@ -10,7 +10,7 @@
         "skipped_old": 0,
         "skipped_undated": 0
       },
-      "last_success_at": "2026-12-05T23:16:55.516316+00:00",
+      "last_success_at": "2026-12-06T04:01:46.857071+00:00",
       "monitoring_started_at": "2026-10-12T20:27:48+00:00",
       "pending": {},
       "seen": [
@@ -77,7 +77,7 @@
     },
     "Яндекс": {
       "error": true,
-      "failure_streak": 9,
+      "failure_streak": 10,
       "filter_version": 2,
       "initialized": true,
       "last_alert_at": "2026-12-04T17:27:15.278438+00:00",
@@ -86,9 +86,9 @@
         "skipped_old": 0,
         "skipped_undated": 0
       },
-      "last_error": "Страница проверки доступа: отзывы не получены",
-      "last_error_stage": "чтение площадки",
-      "last_failure_at": "2026-12-05T23:16:49.600277+00:00",
+      "last_error": "HTTP 401",
+      "last_error_stage": "отправка или сохранение состояния",
+      "last_failure_at": "2026-12-06T04:01:45.137115+00:00",
       "last_success_at": "2026-11-30T23:43:22.716776+00:00",
       "monitoring_started_at": "2026-10-12T20:27:48+00:00",
       "pending": {},
@@ -105,6 +105,7 @@
         "2e4cb40cbb6f2b59e032c7b4f42a0fde2c9d8754c4c928d899f0f4dbb5b19b62",
         "307aaee74a4df3d1fe8420087320ae37e329655c5757dd1e894895c72560f01f",
         "37e09b00f21c70383585cbefc9df52cb22650d94f44520f89c7946c2de57f724",
+        "3c614004759871c0c617a23c81021331052772ac1bde97a64172c2603229f2b9",
         "45449ec813202b9668077498563614fde6c5c36154128bce80af2a01076b79e6",
         "5009fa80da18ed34c94379c95bf13e8cbab932da54fa850c6c059ca9b9c6d97a",
         "53158ac36e1a98c3275e36c5906bdf5ca8225fedc2a3ec9db02bbfc9ce74f027",
