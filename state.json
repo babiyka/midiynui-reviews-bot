@@ -10,7 +10,7 @@
         "skipped_old": 0,
         "skipped_undated": 0
       },
-      "last_success_at": "2026-12-08T14:30:08.891650+00:00",
+      "last_success_at": "2026-12-09T00:59:54.864854+00:00",
       "monitoring_started_at": "2026-10-12T20:27:48+00:00",
       "pending": {},
       "seen": [
@@ -77,7 +77,7 @@
     },
     "Яндекс": {
       "error": true,
-      "failure_streak": 16,
+      "failure_streak": 17,
       "filter_version": 2,
       "initialized": true,
       "last_alert_at": "2026-12-04T17:27:15.278438+00:00",
@@ -88,7 +88,7 @@
       },
       "last_error": "Страница проверки доступа: отзывы не получены",
       "last_error_stage": "чтение площадки",
-      "last_failure_at": "2026-12-08T14:29:59.934283+00:00",
+      "last_failure_at": "2026-12-09T00:59:49.519726+00:00",
       "last_success_at": "2026-11-30T23:43:22.716776+00:00",
       "monitoring_started_at": "2026-10-12T20:27:48+00:00",
       "pending": {},
