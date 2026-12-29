@@ -2,7 +2,7 @@
   "sources": {
     "2ГИС": {
       "error": true,
-      "failure_streak": 62,
+      "failure_streak": 63,
       "filter_version": 2,
       "initialized": true,
       "last_counts": {
@@ -12,7 +12,7 @@
       },
       "last_error": "HTTP 401",
       "last_error_stage": "отправка или сохранение состояния",
-      "last_failure_at": "2026-12-28T19:03:33.657282+00:00",
+      "last_failure_at": "2026-12-29T02:25:29.180885+00:00",
       "last_success_at": "2026-12-10T04:10:50.911179+00:00",
       "monitoring_started_at": "2026-10-12T20:27:48+00:00",
       "pending": {},
@@ -81,7 +81,7 @@
     },
     "Яндекс": {
       "error": true,
-      "failure_streak": 81,
+      "failure_streak": 82,
       "filter_version": 2,
       "initialized": true,
       "last_alert_at": "2026-12-04T17:27:15.278438+00:00",
@@ -90,9 +90,9 @@
         "skipped_old": 0,
         "skipped_undated": 0
       },
-      "last_error": "Страница проверки доступа: отзывы не получены",
-      "last_error_stage": "чтение площадки",
-      "last_failure_at": "2026-12-28T19:03:25.998580+00:00",
+      "last_error": "HTTP 401",
+      "last_error_stage": "отправка или сохранение состояния",
+      "last_failure_at": "2026-12-29T02:25:25.392596+00:00",
       "last_success_at": "2026-11-30T23:43:22.716776+00:00",
       "monitoring_started_at": "2026-10-12T20:27:48+00:00",
       "pending": {},
@@ -126,10 +126,12 @@
         "73b8f5839a37323dd9fa14520887f2db3599a96783947819c8bf46e1faab4f87",
         "73df9eb084d2271517fc8e9e515497d7df825ac852ae2f4cb0f07d9338f54ab3",
         "7697925c295efb22a2d10b71c108101d4cea53c02ad737700db54141969494fb",
+        "781063e8358c65a774389878fc6928710cdb5176afca7afd6e5360d52a58fb6e",
         "7a7fe64f72b4eb11a632ab461144fd736b7d5c57ca3a448be0a1b4ad11fbf015",
         "7cc2f53eab9b77acc2d51fe73cd2378d1ae2b23247ec3560e13816aae2d7efdc",
         "7d0c752f2eb6327fb306291a05beb1baf107656f0a2b5d10aab14ef02a6923cf",
         "806af1b6c7ff65f4945061d702c75ca383c3e623f52474e5d9a7d467110d0161",
+        "911f5f245e3c56638067b87b00f82998f4c015923f2c78fd188375c3748799ab",
         "9659a07d65e3a8ca32c98c3663399c3e6c3e6605d3e6d682aa2305834ccec759",
         "96f80f0933f3d65a00a052031ee3ddeca0c8a9d026a94e1bea90c0556c7c392b",
         "97c91a4dfd8688f331842cb73d7e325c6d2306af42bc190dd2ef18b91c9a89aa",
@@ -157,6 +159,7 @@
         "e0401394344a29520a9b98ae5e085fd2dad3f9221860e36a0d75712f692cbfc9",
         "e16f3166b1acd08b048908a38ec5a8e9398384bc2cf2fcf026bcb4334c777f5b",
         "e20724604ede41ebbb7183b5417adbd9cb5280332ecbf39496eb44be4ec08b15",
+        "e814dc45ca44e173cc50468013297b3f93010cfeb698ba67d3399f800de774fc",
         "ef1f59a70f808910b4867ef866691b5cdf95758d6eaaf155f4ebae75d5508491",
         "f7b66a938bbc503b66468d6cb3cdf0683d5b6510184e500c54ef0ee26ea28159"
       ]
